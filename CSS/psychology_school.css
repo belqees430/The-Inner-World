@@ -1,0 +1,119 @@
+/*
+  * project Name: Inside Human Mind
+  * project URL: https:inside human mind.com/
+  * Updated: sep 10 2026  v1
+  * devolober: Belqees Abduallah Salem AL_Saba'a
+
+*/
+
+
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #031119;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+
+}
+
+
+header {
+  background-color: #1b262c;
+  border-bottom: 2px solid #e3a127;
+  padding:10px 0 ;
+}
+
+.navbar ul {
+
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+
+}
+
+.navbar a {
+text-decoration: none;
+color: aliceblue;
+font-weight: bold;
+font-size: 18px;
+transition: color 0.3s ease;
+}
+
+.navbar a:hover, .navbar a:active {
+  color: #e3a127;
+
+}
+
+
+main {
+  padding: 20ox;
+  text-align: center;
+}
+
+
+h1 {
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-size: 2rem;
+  color: #e3a127;
+}
+
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color:#1b262c;
+  border: 2px solid #e3a127;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+th, td {
+padding: 20px;
+border: 2px solid #e3a127;
+text-align: center;
+
+}
+
+th {
+  /* background-color: #e3a127; */
+  color:aliceblue
+  font-weight: bold;
+
+}
+
+
+/* tr:first-child {
+
+background-color:#e3a127;
+
+} */
+
+@media (max-width:758px) {
+.navbar ul {
+  flex-direction: column;
+  gap: 15px;
+}
+table {
+width: 100%;
+font-size: 14px;
+
+}
+
+}
+
+@media (max-width: 480px) {
+h1{
+  font-size: 1.2rem;
+}
+.navbar a{
+
+  font-size: 16px;
+}
+}
